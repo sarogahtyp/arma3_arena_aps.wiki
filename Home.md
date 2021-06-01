@@ -8,3 +8,5 @@ If the countermeasure is successfull then the incoming threat is hit by some shr
 The script spawns some bullets above the tank which create the shrapnel cone. Then the incoming threat gets (hopefully) directed to ground.
 
 [Demo video of script](https://youtu.be/_Uz2HB55UHw)
+
+[https://forums.bohemia.net/forums/topic/234854-release-ssaaps-sarogahtyps-simple-arena-active-protection-system-for-vehicles-script/](BI - Forums - SSAAPS - Sarogahtyps Simple Arena Active Protection System for vehicles)
