@@ -9,4 +9,4 @@ The script spawns some bullets above the tank which create the shrapnel cone. Th
 
 [Demo video of script](https://youtu.be/_Uz2HB55UHw)
 
-[https://forums.bohemia.net/forums/topic/234854-release-ssaaps-sarogahtyps-simple-arena-active-protection-system-for-vehicles-script/](BI - Forums - SSAAPS - Sarogahtyps Simple Arena Active Protection System for vehicles)
+[BI - Forums](https://forums.bohemia.net/forums/topic/234854-release-ssaaps-sarogahtyps-simple-arena-active-protection-system-for-vehicles-script/)
